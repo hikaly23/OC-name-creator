@@ -4,6 +4,8 @@
     { "source": "/oc-name-creator", "destination": "/index.html" },
     { "source": "/oc-world", "destination": "/oc-world.html" },
     { "source": "/oc-character-generator", "destination": "https://oc-lab.vercel.app/oc-character-generator" },
-    { "source": "/oc-character-generator/:path*", "destination": "https://oc-lab.vercel.app/oc-character-generator/:path*" }
+    { "source": "/oc-character-generator/:path*", "destination": "https://oc-lab.vercel.app/oc-character-generator/:path*" },
+    { "source": "/jp-test", "destination": "https://jp-test-final.vercel.app/jp-test" },
+    { "source": "/jp-test/:path*", "destination": "https://jp-test-final.vercel.app/jp-test/:path*" }
   ]
 }
