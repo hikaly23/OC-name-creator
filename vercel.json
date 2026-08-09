@@ -8,6 +8,8 @@
     { "source": "/jp-test", "destination": "https://jp-test-final.vercel.app/jp-test" },
     { "source": "/jp-test/:path*", "destination": "https://jp-test-final.vercel.app/jp-test/:path*" },
     { "source": "/jp-pronunciation-test-0802", "destination": "https://jp-pronunciation-test.vercel.app/jp-pronunciation-test-0802" },
-    { "source": "/jp-pronunciation-test-0802/:path*", "destination": "https://jp-pronunciation-test.vercel.app/jp-pronunciation-test-0802/:path*" }
+    { "source": "/jp-pronunciation-test-0802/:path*", "destination": "https://jp-pronunciation-test.vercel.app/jp-pronunciation-test-0802/:path*" },
+    { "source": "/oc-web-example", "destination": "https://oc-web-example.vercel.app/oc-web-example" },
+    { "source": "/oc-web-example/:path*", "destination": "https://oc-web-example.vercel.app/oc-web-example/:path*" }
   ]
 }
